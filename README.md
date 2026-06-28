@@ -4,6 +4,9 @@
 
 ---
 
+## 🌐 Live Demo
+🔗 https://syncora-todo-application.vercel.app
+
 ## 🎯 Assignment Fulfillment Checklist
 
 This project was built to strictly adhere to the requirements of the Developer Assignment:
@@ -35,6 +38,16 @@ This project was built to strictly adhere to the requirements of the Developer A
 - Responsive UI
 
 ➡️ See **[FEATURES.md](./FEATURES.md)** for complete documentation.
+
+---
+
+## 📚 Documentation Directory
+
+| File            | Description                                                                 |
+| --------------- | --------------------------------------------------------------------------- |
+| **[FEATURES.md](./FEATURES.md)**| Complete feature specification, security, and business logic.               |
+| **[API.md](./API.md)**      | Backend REST APIs, endpoints, request/response examples, and API usage.     |
+| **[SETUP.md](./SETUP.md)**    | Detailed installation guide, environment configuration, and database setup. |
 
 ---
 
@@ -148,15 +161,6 @@ PostgreSQL Database
 
 ---
 
-## 📚 Documentation Directory
-
-| File            | Description                                                                 |
-| --------------- | --------------------------------------------------------------------------- |
-| **[FEATURES.md](./FEATURES.md)**| Complete feature specification, security, and business logic.               |
-| **[API.md](./API.md)**      | Backend REST APIs, endpoints, request/response examples, and API usage.     |
-| **[SETUP.md](./SETUP.md)**    | Detailed installation guide, environment configuration, and database setup. |
-
----
 
 ## 🚀 Quick Start Guide
 
